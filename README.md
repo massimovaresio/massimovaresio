@@ -15,8 +15,8 @@ I'm an IT professional operating in the public sector with a background spanning
 * 🐈 **Cats:** proud cat parent.
 
 #### **Sports and leisure**
-* ⛰️ **Hiking:** exploring trails, alpine environments, and nature.
-* 🥊 **MMA:** martial arts practitioner focused on discipline, movement, and physical condition.
+* ⛰️ **Hiking and climbing:** exploring trails, alpine environments, and nature.
+* 🥊 **Self defence:** martial arts practitioner focused on discipline, movement, and physical condition.
 * 🧘‍♂️ **Meditation:** daily mindfulness practice for focus, mental clarity, and awareness.
 
 ---
